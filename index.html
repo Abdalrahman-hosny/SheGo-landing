@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SheGO - رعاية صحية عند الطلب</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="imgs/f9acc8e2-b1ce-4b8f-b1ca-b521e79e5ebb-removebg-preview.png">
+    <link rel="apple-touch-icon" href="imgs/f9acc8e2-b1ce-4b8f-b1ca-b521e79e5ebb-removebg-preview.png">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container-fluid px-4">
+            <!-- Logo and Brand -->
+            <a class="navbar-brand d-flex align-items-center" href="#home">
+                <img src="imgs/f9acc8e2-b1ce-4b8f-b1ca-b521e79e5ebb-removebg-preview.png" 
+                     alt="شعار SheGO" 
+                     class="logo-img">
+                <span class="brand-name">SheGO</span>
+            </a>
+            
+            <!-- Mobile Toggle Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                    aria-controls="navbarNav" aria-expanded="false" 
+                    aria-label="تبديل القائمة">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <!-- Navbar Items -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">
+                            <i class="fas fa-home me-2"></i>
+                            <span>الرئيسية</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">
+                            <i class="fas fa-info-circle me-2"></i>
+                            <span>من نحن</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#features">
+                            <i class="fas fa-star me-2"></i>
+                            <span>المميزات</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="privacy.html">
+                            <i class="fas fa-shield-alt me-2"></i>
+                            <span>سياسة الخصوصية</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="refund.html">
+                            <i class="fas fa-undo-alt me-2"></i>
+                            <span>سياسة الاسترجاع</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn-download" href="#download">
+                            <i class="fas fa-download"></i>
+                            <span>تحميل</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <!-- Content Column -->
+                <div class="col-lg-6 hero-content">
+                    <div class="hero-badge">
+                        <i class="fas fa-heartbeat"></i>
+                        <span>رعاية صحية عند الطلب</span>
+                    </div>
+                    <h1 class="hero-title">
+                        رعاية صحية منزلية ومستشفيات عند الطلب
+                    </h1>
+                    <p class="hero-subtitle">
+                        احصل على رعاية صحية احترافية في أي وقت وفي أي مكان. ربط ذكي مع أقرب مقدم خدمة متاح - أطباء، تمريض، إسعاف والمزيد
+                    </p>
+                    
+                    <!-- Features List -->
+                    <ul class="hero-features">
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span>خدمات 24/7</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span>أطباء ومعالجون معتمدون</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span>تتبع فوري ومتابعة إلكترونية</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span>خدمات شاملة من منزلك</span>
+                        </li>
+                    </ul>
+                    
+                    <!-- CTA Buttons -->
+                    <div class="hero-cta">
+                        <a href="#download" class="btn-download-hero">
+                            <i class="fas fa-download"></i>
+                            <span>حمّل التطبيق الآن</span>
+                        </a>
+                        <a href="#about" class="btn-learn-more">
+                            <span>اعرف المزيد</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Phone Mockup Column -->
+                <div class="col-lg-6 hero-phone-wrapper">
+                    <div class="phone-mockup">
+                        <div class="phone-frame">
+                            <div class="phone-screen">
+                                <div class="phone-content">
+                                    <!-- App Screenshots Animation -->
+                                    <div class="phone-slide active">
+                                        <div class="phone-app-screen">
+                                            <div class="phone-status-bar">
+                                                <span>9:41</span>
+                                                <div class="phone-icons">
+                                                    <i class="fas fa-signal"></i>
+                                                    <i class="fas fa-wifi"></i>
+                                                    <i class="fas fa-battery-three-quarters"></i>
+                                                </div>
+                                            </div>
+                                            <div class="phone-app-content">
+                                                <div class="app-header">
+                                                    <i class="fas fa-user-md"></i>
+                                                    <h3>ابحث عن طبيب</h3>
+                                                </div>
+                                                <div class="app-search">
+                                                    <i class="fas fa-search"></i>
+                                                    <span>ابحث عن تخصص...</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="phone-slide">
+                                        <div class="phone-app-screen">
+                                            <div class="phone-status-bar">
+                                                <span>9:41</span>
+                                                <div class="phone-icons">
+                                                    <i class="fas fa-signal"></i>
+                                                    <i class="fas fa-wifi"></i>
+                                                    <i class="fas fa-battery-three-quarters"></i>
+                                                </div>
+                                            </div>
+                                            <div class="phone-app-content">
+                                                <div class="app-header">
+                                                    <i class="fas fa-ambulance"></i>
+                                                    <h3>طلب إسعاف</h3>
+                                                </div>
+                                                <div class="app-feature-list">
+                                                    <div class="feature-item">
+                                                        <i class="fas fa-hospital"></i>
+                                                        <span>إسعاف مجهز</span>
+                                                    </div>
+                                                    <div class="feature-item">
+                                                        <i class="fas fa-user-md"></i>
+                                                        <span>طبيب أو مسعف</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="phone-slide">
+                                        <div class="phone-app-screen">
+                                            <div class="phone-status-bar">
+                                                <span>9:41</span>
+                                                <div class="phone-icons">
+                                                    <i class="fas fa-signal"></i>
+                                                    <i class="fas fa-wifi"></i>
+                                                    <i class="fas fa-battery-three-quarters"></i>
+                                                </div>
+                                            </div>
+                                            <div class="phone-app-content">
+                                                <div class="app-header">
+                                                    <i class="fas fa-home"></i>
+                                                    <h3>خدمات منزلية</h3>
+                                                </div>
+                                                <div class="app-feature-grid">
+                                                    <div class="feature-card">
+                                                        <i class="fas fa-syringe"></i>
+                                                        <span>تحاليل</span>
+                                                    </div>
+                                                    <div class="feature-card">
+                                                        <i class="fas fa-x-ray"></i>
+                                                        <span>أشعة</span>
+                                                    </div>
+                                                    <div class="feature-card">
+                                                        <i class="fas fa-pills"></i>
+                                                        <span>أدوية</span>
+                                                    </div>
+                                                    <div class="feature-card">
+                                                        <i class="fas fa-syringe"></i>
+                                                        <span>تطعيمات</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Floating Elements -->
+                        <div class="floating-element floating-1">
+                            <i class="fas fa-user-md"></i>
+                        </div>
+                        <div class="floating-element floating-2">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <div class="floating-element floating-3">
+                            <i class="fas fa-ambulance"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Background Decorations -->
+        <div class="hero-bg-decoration"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">من نحن</h2>
+                <p class="section-subtitle">
+                    منصة رقمية وسيطة لتقديم رعاية صحية منزلية ومستشفيات بطريقة On-Demand
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h3 class="service-title">الأطباء</h3>
+                    <p class="service-description">
+                        زيارة منزلية أو مستشفى، تخصصات متعددة
+                    </p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-user-nurse"></i>
+                    </div>
+                    <h3 class="service-title">التمريض</h3>
+                    <p class="service-description">
+                        رعاية منزلية أو في المستشفى (أطفال – كبار – ICU – إجراءات خاصة)
+                    </p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-ambulance"></i>
+                    </div>
+                    <h3 class="service-title">الإسعاف</h3>
+                    <p class="service-description">
+                        حضانات أو بالغين، مجهز بمسعف أو طبيب أو أجهزة أكسجين وتنفس صناعي
+                    </p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3 class="service-title">تحاليل وأشعة منزلية</h3>
+                    <p class="service-description">
+                        تحاليل منزلية وأشعة منزلية
+                    </p>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-pills"></i>
+                    </div>
+                    <h3 class="service-title">توصيل أدوية وأجهزة</h3>
+                    <p class="service-description">
+                        توصيل أدوية وأجهزة طبية للإيجار
+                    </p>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3 class="service-title">المتابعة الإلكترونية</h3>
+                    <p class="service-description">
+                        المتابعة الإلكترونية (Tele Follow-up)
+                    </p>
+                </div>
+
+                <!-- Service 7 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-procedures"></i>
+                    </div>
+                    <h3 class="service-title">تدخلات طبية متقدمة</h3>
+                    <p class="service-description">
+                        تدخلات طبية متقدمة داخل المستشفيات أو المنزل
+                    </p>
+                </div>
+
+                <!-- Service 8 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-syringe"></i>
+                    </div>
+                    <h3 class="service-title">تطعيمات منزلية</h3>
+                    <p class="service-description">
+                        تطعيمات منزلية
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">ميزات النظام الأساسية</h2>
+                <p class="section-subtitle">
+                    تقنيات متقدمة لتقديم أفضل تجربة رعاية صحية
+                </p>
+            </div>
+
+            <div class="features-grid">
+                <!-- Feature 1 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-search-location"></i>
+                    </div>
+                    <h3 class="feature-title">خوارزمية المطابقة الذكية</h3>
+                    <p class="feature-description">
+                        لتحديد أقرب مقدم خدمة
+                    </p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <h3 class="feature-title">تتبع GPS المباشر</h3>
+                    <p class="feature-description">
+                        لمتابعة مقدم الخدمة
+                    </p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                    <h3 class="feature-title">نظام الدفع</h3>
+                    <p class="feature-description">
+                        مع خيارات متعددة
+                    </p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3 class="feature-title">نظام التقييم</h3>
+                    <p class="feature-description">
+                        لتقييم الخدمة والمقدمين
+                    </p>
+                </div>
+
+                <!-- Feature 5 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <h3 class="feature-title">أولوية الطوارئ</h3>
+                    <p class="feature-description">
+                        للحالات الحرجة
+                    </p>
+                </div>
+
+                <!-- Feature 6 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="feature-title">التحليلات والخريطة الحرارية</h3>
+                    <p class="feature-description">
+                        لمتابعة الأداء والتوزيع الجغرافي للطلبات
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Section -->
+    <section id="download" class="download-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- Content Column -->
+                <div class="col-lg-6 download-content">
+                    <div class="download-badge">
+                        <i class="fas fa-mobile-alt"></i>
+                        <span>حمّل التطبيق الآن</span>
+                    </div>
+                    <h2 class="download-title">
+                        احصل على SheGO على هاتفك
+                    </h2>
+                    <p class="download-subtitle">
+                        حمّل التطبيق الآن واستمتع برعاية صحية احترافية في أي وقت وفي أي مكان
+                    </p>
+                    
+                    <!-- Download Buttons -->
+                    <div class="download-buttons">
+                        <a href="#" class="download-btn download-btn-google" target="_blank">
+                            <div class="store-badge-content">
+                                <i class="fab fa-google-play"></i>
+                                <div class="store-badge-text">
+                                    <span class="store-badge-top">احصل عليه من</span>
+                                    <span class="store-badge-bottom">Google Play</span>
+                                </div>
+                            </div>
+                        </a>
+                        <a href="#" class="download-btn download-btn-apple" target="_blank">
+                            <div class="store-badge-content">
+                                <i class="fab fa-apple"></i>
+                                <div class="store-badge-text">
+                                    <span class="store-badge-top">حمّل من</span>
+                                    <span class="store-badge-bottom">App Store</span>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    
+                    <!-- Features -->
+                    <div class="download-features">
+                        <div class="download-feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>سهل الاستخدام</span>
+                        </div>
+                        <div class="download-feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>آمن ومحمي</span>
+                        </div>
+                        <div class="download-feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>مجاني تماماً</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Phone Mockup Column -->
+                <div class="col-lg-6 download-phone-wrapper">
+                    <div class="download-phone-mockup">
+                        <div class="download-phone-frame">
+                            <div class="download-phone-screen">
+                                <div class="download-phone-content">
+                                    <!-- App Logo Screen -->
+                                    <div class="app-logo-screen">
+                                        <div class="app-logo-container">
+                                            <img src="imgs/f9acc8e2-b1ce-4b8f-b1ca-b521e79e5ebb-removebg-preview.png" 
+                                                 alt="SheGO Logo" 
+                                                 class="app-logo-image">
+                                            <h3 class="app-logo-text">SheGO</h3>
+                                        </div>
+                                        <div class="loading-dots">
+                                            <span class="dot"></span>
+                                            <span class="dot"></span>
+                                            <span class="dot"></span>
+                                        </div>
+                                        <p class="loading-text">جاري التحميل...</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Decorative Elements -->
+                        <div class="download-floating-icon download-icon-1">
+                            <i class="fas fa-download"></i>
+                        </div>
+                        <div class="download-floating-icon download-icon-2">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <div class="download-floating-icon download-icon-3">
+                            <i class="fas fa-cloud-download-alt"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Background Elements -->
+        <div class="download-bg-elements"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-wave"></div>
+        <div class="container">
+            <div class="footer-content">
+                <!-- Footer Top Section -->
+                <div class="footer-top">
+                    <div class="row">
+                        <!-- About Column -->
+                        <div class="col-lg-4 col-md-6 footer-column">
+                            <div class="footer-widget">
+                                <div class="footer-logo">
+                                    <img src="imgs/f9acc8e2-b1ce-4b8f-b1ca-b521e79e5ebb-removebg-preview.png" 
+                                         alt="SheGO Logo" 
+                                         class="footer-logo-img">
+                                    <span class="footer-brand-name">SheGO</span>
+                                </div>
+                                <p class="footer-description">
+                                    منصة رقمية وسيطة لتقديم رعاية صحية منزلية ومستشفيات بطريقة On-Demand. رعاية صحية سريعة وآمنة في أي وقت وفي أي مكان.
+                                </p>
+                                <div class="footer-social">
+                                    <a href="#" class="social-icon" aria-label="فيسبوك">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="social-icon" aria-label="تويتر">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" class="social-icon" aria-label="إنستجرام">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                    <a href="#" class="social-icon" aria-label="لينكد إن">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="social-icon" aria-label="يوتيوب">
+                                        <i class="fab fa-youtube"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Quick Links Column -->
+                        <div class="col-lg-2 col-md-6 footer-column">
+                            <div class="footer-widget">
+                                <h4 class="footer-widget-title">روابط سريعة</h4>
+                                <ul class="footer-links">
+                                    <li>
+                                        <a href="#home">
+                                            <i class="fas fa-chevron-left"></i>
+                                            <span>الرئيسية</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#about">
+                                            <i class="fas fa-chevron-left"></i>
+                                            <span>من نحن</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#features">
+                                            <i class="fas fa-chevron-left"></i>
+                                            <span>المميزات</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#download">
+                                            <i class="fas fa-chevron-left"></i>
+                                            <span>تحميل التطبيق</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Services Column -->
+                        <div class="col-lg-3 col-md-6 footer-column">
+                            <div class="footer-widget">
+                                <h4 class="footer-widget-title">خدماتنا</h4>
+                                <ul class="footer-links">
+                                    <li>
+                                        <a href="#about">
+                                            <i class="fas fa-chevron-left"></i>
+                                            <span>الأطباء</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#about">
+                                            <i class="fas fa-chevron-left"></i>
+                                            <span>التمريض</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#about">
+                                            <i class="fas fa-chevron-left"></i>
+                                            <span>الإسعاف</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#about">
+                                            <i class="fas fa-chevron-left"></i>
+                                            <span>تحاليل وأشعة</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#about">
+                                            <i class="fas fa-chevron-left"></i>
+                                            <span>المتابعة الإلكترونية</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Contact Column -->
+                        <div class="col-lg-3 col-md-6 footer-column">
+                            <div class="footer-widget">
+                                <h4 class="footer-widget-title">اتصل بنا</h4>
+                                <ul class="footer-contact">
+                                    <li>
+                                        <i class="fas fa-phone"></i>
+                                        <span>+20 XXX XXX XXXX</span>
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-envelope"></i>
+                                        <span>info@shego.com</span>
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-map-marker-alt"></i>
+                                        <span>القاهرة، مصر</span>
+                                    </li>
+                                </ul>
+                                <div class="footer-apps">
+                                    <h5 class="footer-apps-title">حمّل التطبيق</h5>
+                                    <div class="footer-app-buttons">
+                                        <a href="#" class="footer-app-btn" aria-label="Google Play">
+                                            <i class="fab fa-google-play"></i>
+                                            <span>Google Play</span>
+                                        </a>
+                                        <a href="#" class="footer-app-btn" aria-label="App Store">
+                                            <i class="fab fa-apple"></i>
+                                            <span>App Store</span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Footer Bottom Section -->
+                <div class="footer-bottom">
+                    <div class="row align-items-center">
+                        <div class="col-md-6">
+                            <p class="footer-copyright">
+                                &copy; 2024 <strong>SheGO</strong>. جميع الحقوق محفوظة.
+                            </p>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="footer-legal">
+                                <a href="privacy.html">سياسة الخصوصية</a>
+                                <span class="footer-separator">|</span>
+                                <a href="refund.html">سياسة الاسترجاع</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTop" class="scroll-to-top" aria-label="العودة للأعلى">
+        <div class="scroll-to-top-inner">
+            <div class="scroll-to-top-icon">
+                <i class="fas fa-arrow-up"></i>
+            </div>
+            <div class="scroll-to-top-particles">
+                <span class="particle particle-1"></span>
+                <span class="particle particle-2"></span>
+                <span class="particle particle-3"></span>
+                <span class="particle particle-4"></span>
+            </div>
+        </div>
+        <div class="scroll-to-top-ripple"></div>
+    </button>
+
+    <!-- Loading Overlay -->
+    <div id="pageLoader" class="page-loader">
+        <div class="loader-content">
+            <div class="loader-logo-container">
+                <img src="imgs/f9acc8e2-b1ce-4b8f-b1ca-b521e79e5ebb-removebg-preview.png" 
+                     alt="SheGO Logo" 
+                     class="loader-logo">
+                <div class="loader-spinner"></div>
+            </div>
+            <div class="loader-text">جاري التحميل...</div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Page Loader Script -->
+    <script src="js/page-loader.js"></script>
+    
+    <!-- Scroll Animations Script -->
+    <script src="js/scroll-animations.js"></script>
+    
+    <!-- Scroll to Top Script -->
+    <script src="js/scroll-to-top.js"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "title": "SheGO",
+    "logoAlt": "شعار SheGO"
+  },
+  "aria": {
+    "toggleNav": "تبديل القائمة"
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "about": "من نحن",
+    "privacy": "سياسة الخصوصية",
+    "refund": "سياسة الاسترجاع",
+    "download": "تحميل",
+    "language": "العربية",
+    "languages": {
+      "ar": "العربية",
+      "en": "English"
+    }
+  },
+  "hero": {
+    "badge": "رعاية صحية عند الطلب",
+    "title": "رعاية صحية منزلية ومستشفيات عند الطلب",
+    "subtitle": "احصل على رعاية صحية احترافية في أي وقت وفي أي مكان. ربط ذكي مع أقرب مقدم خدمة متاح - أطباء، تمريض، إسعاف والمزيد",
+    "feature1": "خدمات 24/7",
+    "feature2": "أطباء ومعالجون معتمدون",
+    "feature3": "تتبع فوري ومتابعة إلكترونية",
+    "feature4": "خدمات شاملة من منزلك",
+    "download": "حمّل التطبيق الآن",
+    "learnMore": "اعرف المزيد",
+    "phone": {
+      "screen1": {
+        "title": "ابحث عن طبيب",
+        "search": "ابحث عن تخصص..."
+      },
+      "screen2": {
+        "title": "طلب إسعاف",
+        "item1": "إسعاف مجهز",
+        "item2": "طبيب أو مسعف"
+      },
+      "screen3": {
+        "title": "خدمات منزلية",
+        "item1": "تحاليل",
+        "item2": "أشعة",
+        "item3": "أدوية",
+        "item4": "تطعيمات"
+      }
+    }
+  },
+  "about": {
+    "title": "من نحن",
+    "subtitle": "منصة رقمية وسيطة لتقديم رعاية صحية منزلية ومستشفيات بطريقة On-Demand",
+    "services": {
+      "doctor": {
+        "title": "الأطباء",
+        "description": "زيارة منزلية أو مستشفى، تخصصات متعددة"
+      },
+      "nursing": {
+        "title": "التمريض",
+        "description": "رعاية منزلية أو في المستشفى (أطفال – كبار – ICU – إجراءات خاصة)"
+      },
+      "ambulance": {
+        "title": "الإسعاف",
+        "description": "حضانات أو بالغين، مجهز بمسعف أو طبيب أو أجهزة أكسجين وتنفس صناعي"
+      },
+      "lab": {
+        "title": "تحاليل وأشعة منزلية",
+        "description": "تحاليل منزلية وأشعة منزلية"
+      },
+      "medication": {
+        "title": "توصيل أدوية وأجهزة",
+        "description": "توصيل أدوية وأجهزة طبية للإيجار"
+      },
+      "tele": {
+        "title": "المتابعة الإلكترونية",
+        "description": "المتابعة الإلكترونية (Tele Follow-up)"
+      },
+      "advanced": {
+        "title": "تدخلات طبية متقدمة",
+        "description": "تدخلات طبية متقدمة داخل المستشفيات أو المنزل"
+      },
+      "vaccination": {
+        "title": "تطعيمات منزلية",
+        "description": "تطعيمات منزلية"
+      }
+    }
+  },
+  "features": {
+    "title": "ميزات النظام الأساسية",
+    "subtitle": "تقنيات متقدمة لتقديم أفضل تجربة رعاية صحية",
+    "matching": {
+      "title": "Smart Matching Algorithm",
+      "description": "لتحديد أقرب مقدم خدمة"
+    },
+    "tracking": {
+      "title": "Live GPS Tracking",
+      "description": "لمتابعة مقدم الخدمة"
+    },
+    "payment": {
+      "title": "Payment Engine",
+      "description": "مع خيارات متعددة"
+    },
+    "rating": {
+      "title": "Rating Engine",
+      "description": "لتقييم الخدمة والمقدمين"
+    },
+    "emergency": {
+      "title": "Emergency Prioritization",
+      "description": "للحالات الحرجة"
+    },
+    "analytics": {
+      "title": "Analytics & Heatmaps",
+      "description": "لمتابعة الأداء والتوزيع الجغرافي للطلبات"
+    }
+  },
+  "content": {
+    "welcome": "مرحباً بك في SheGO",
+    "description": "هذا موقع تجريبي للتوضيح"
+  }
+}
